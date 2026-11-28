@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#E3F1DC"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<rect x="170" y="78" width="60" height="44" rx="8" fill="#2F5D1E"/>
+<path d="M176 120h48v28q38 12 38 44v132q0 20-20 20H158q-20 0-20-20V192q0-32 38-44z" fill="#8DBE6F"/>
+<path d="M156 210v110" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+<rect x="148" y="218" width="104" height="70" rx="8" fill="#fff"/>
+<text x="200" y="248" font-size="21" font-weight="800" text-anchor="middle" fill="#3F6B2C">MATCHA</text><text x="200" y="272" font-size="15" text-anchor="middle" fill="#6a8f55">LATTE</text></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#DDF1FF"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<rect x="143" y="76" width="114" height="18" rx="4" fill="#E0A800"/>
+<path d="M146 94h108l-8 210H154z" fill="#FFD23F"/>
+<rect x="152" y="304" width="96" height="40" rx="8" fill="#fff"/>
+<circle cx="200" cy="148" r="22" fill="#FF8A00"/><g stroke="#FF8A00" stroke-width="5" stroke-linecap="round"><path d="M200 112v-8M200 184v8M164 148h-8M236 148h8M174 122l-6-6M232 122l6-6M174 174l-6 6M232 174l6 6"/></g>
+<text x="200" y="236" font-size="30" font-weight="800" text-anchor="middle" fill="#1F4E8C">SPF 50</text><text x="200" y="262" font-size="14" font-weight="700" text-anchor="middle" fill="#1F4E8C">SUNSCREEN</text></svg>

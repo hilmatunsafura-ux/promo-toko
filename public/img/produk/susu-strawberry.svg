@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#FFE4EC"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<path d="M128 150h144v190H128z" fill="#FF8FAB"/><path d="M128 150l22-52h100l22 52z" fill="#FF5C8A"/>
+<path d="M150 98h100v-14H150z" fill="#E03E72"/>
+<circle cx="200" cy="224" r="46" fill="#fff"/>
+<path d="M200 248c-24-12-26-38-8-44 8-3 8 0 8 0s0-3 8 0c18 6 16 32-8 44z" fill="#E5173F"/><path d="M188 204l12 8 12-8-6-8h-12z" fill="#2E9B4F"/>
+<text x="200" y="312" font-size="17" font-weight="800" text-anchor="middle" fill="#fff">STRAWBERRY</text></svg>

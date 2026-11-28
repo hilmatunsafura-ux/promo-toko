@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#FFE9D9"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<path d="M118 96L162 74Q200 114 238 74L282 96L340 156L298 192L274 168V330H126V168L102 192L60 156Z" fill="#2F80ED"/>
+<path d="M162 74Q200 114 238 74" fill="none" stroke="#1B5FBF" stroke-width="9" stroke-linecap="round"/>
+<path d="M126 168V330M274 168V330" stroke="#1B5FBF" stroke-width="2" opacity=".4"/>
+<text x="200" y="236" font-size="20" font-weight="800" text-anchor="middle" fill="#fff" opacity=".9">BASIC</text></svg>

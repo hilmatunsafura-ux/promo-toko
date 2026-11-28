@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#FFF1D6"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<rect x="72" y="96" width="256" height="240" rx="14" fill="#D92D20"/>
+<rect x="72" y="96" width="256" height="22" rx="8" fill="#B42318"/><rect x="72" y="314" width="256" height="22" rx="8" fill="#B42318"/>
+<circle cx="200" cy="198" r="62" fill="#FFF7E0"/><circle cx="200" cy="198" r="50" fill="#F6C453"/>
+<path d="M160 188c14-14 26 14 40 0s26 14 40 0M156 205c14-14 26 14 44 0s26 14 44 0M164 222c14-14 26 14 36 0s22 14 36 0" fill="none" stroke="#C9821A" stroke-width="6" stroke-linecap="round"/>
+<rect x="104" y="268" width="192" height="36" rx="6" fill="#fff"/><text x="200" y="293" font-size="21" font-weight="800" text-anchor="middle" fill="#B42318">MIE GORENG</text></svg>

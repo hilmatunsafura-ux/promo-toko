@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="Arial,Helvetica,sans-serif"><rect width="400" height="400" fill="#E3F6EE"/><ellipse cx="200" cy="344" rx="120" ry="13" fill="#000" opacity=".09"/>
+<rect x="143" y="76" width="114" height="18" rx="4" fill="#9ED8C0"/>
+<path d="M146 94h108l-8 210H154z" fill="#fff" stroke="#BFE5D5" stroke-width="3"/>
+<path d="M150 190h100l-2 46H152z" fill="#4DB6AC"/>
+<rect x="152" y="304" width="96" height="40" rx="8" fill="#4DB6AC"/>
+<text x="200" y="224" font-size="20" font-weight="800" text-anchor="middle" fill="#fff">FACIAL WASH</text>
+<text x="200" y="150" font-size="22" font-weight="800" text-anchor="middle" fill="#2E8B7E">GENTLE</text>
+<g fill="#fff" stroke="#9ED8C0" stroke-width="3"><circle cx="300" cy="140" r="16"/><circle cx="324" cy="176" r="10"/><circle cx="96" cy="190" r="14"/><circle cx="116" cy="140" r="8"/></g></svg>
