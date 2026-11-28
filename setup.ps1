@@ -37,6 +37,8 @@ foreach ($p in $lama) {
     if (Test-Path $t) { Remove-Item $t -Recurse -Force -ErrorAction SilentlyContinue }
 }
 
+$sudahTerpasang = Test-Path (Join-Path $root "artisan")
+
 # 1. Pasang Laravel di folder ini (hanya sekali)
 if (-not (Test-Path (Join-Path $root "artisan"))) {
     Write-Host "1/4 Memasang Laravel di folder ini (butuh internet, tunggu beberapa menit)..." -ForegroundColor Yellow
@@ -104,7 +106,18 @@ if (Test-Path $mysql) {
 # 4. Tabel + data contoh, lalu jalankan
 Write-Host "4/4 Membuat tabel dan data contoh..." -ForegroundColor Yellow
 php artisan optimize:clear | Out-Null
-php artisan migrate:fresh --seed --force
+if ($sudahTerpasang) {
+    Write-Host ""
+    Write-Host "Web ini sudah pernah dipasang. Data lama (produk, foto, promo, riwayat) masih tersimpan." -ForegroundColor Cyan
+    $jawab = Read-Host "Hapus semua data dan isi ulang dengan data contoh? Ketik y untuk hapus, atau tekan Enter untuk MEMPERTAHANKAN data"
+    if ($jawab -eq "y") {
+        php artisan migrate:fresh --seed --force
+    } else {
+        php artisan migrate --force
+    }
+} else {
+    php artisan migrate:fresh --seed --force
+}
 if ($LASTEXITCODE -ne 0) { Write-Host "Migrasi gagal. Kirim pesan error di atas ke Claude." -ForegroundColor Red; exit 1 }
 
 Write-Host ""
